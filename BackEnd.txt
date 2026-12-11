@@ -1,1 +1,6 @@
 Este es el repo del back
+En el back va: 
+1. la logica del negocio
+2. servicios
+3. endpoints
+4. coneccion a la bd
