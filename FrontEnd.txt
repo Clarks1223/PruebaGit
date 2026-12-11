@@ -1,1 +1,2 @@
-Este es el repo del front
+Este es el repo del FrontEnd
+En este va lo que ve el usuario
