@@ -1,4 +1,5 @@
-Este es el repo del back
+Este es el repo del BackEnd
+En este archivo tenemos todo lo que es logica del negocio.
 En el back va: 
 1. la logica del negocio
 2. servicios
